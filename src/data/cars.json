@@ -1,0 +1,167 @@
+[
+    {
+        "id": 1,
+        "brand": "Fiat",
+        "model": "Egea",
+        "price": 800000,
+        "type": "Sedan",
+        "fuel": "Gas",
+        "usage": "City",
+        "image": "/images/fiat-egea.jpg",
+        "description": "Şehir içi kullanım için ideal, ekonomik ve konforlu."
+    },
+    {
+        "id": 2,
+        "brand": "Renault",
+        "model": "Clio",
+        "price": 850000,
+        "type": "Hatchback",
+        "fuel": "Hybrid",
+        "usage": "City",
+        "image": "/images/renault-clio.jpg",
+        "description": "Düşük yakıt tüketimi ve kompakt tasarımıyla öne çıkıyor."
+    },
+    {
+        "id": 3,
+        "brand": "Toyota",
+        "model": "Corolla",
+        "price": 1200000,
+        "type": "Sedan",
+        "fuel": "Hybrid",
+        "usage": "Family",
+        "image": "/images/toyota-corolla.jpg",
+        "description": "Aileler için güvenli, konforlu ve uzun ömürlü bir tercih."
+    },
+    {
+        "id": 4,
+        "brand": "Peugeot",
+        "model": "3008",
+        "price": 1800000,
+        "type": "SUV",
+        "fuel": "Diesel",
+        "usage": "Family",
+        "image": "/images/peugeot-3008.jpg",
+        "description": "Geniş iç hacim, şık tasarım ve güçlü performans."
+    },
+    {
+        "id": 5,
+        "brand": "Tesla",
+        "model": "Model Y",
+        "price": 2500000,
+        "type": "SUV",
+        "fuel": "EV",
+        "usage": "Long distance",
+        "image": "/images/tesla-model-y.jpg",
+        "description": "Teknoloji harikası, tamamen elektrikli ve yüksek menzil."
+    },
+    {
+        "id": 6,
+        "brand": "Toyota",
+        "model": "RAV4 Hybrid",
+        "price": 1450000,
+        "type": "SUV",
+        "fuel": "Hybrid",
+        "usage": "Family",
+        "image": "/images/toyota-rav4.jpg",
+        "description": "Hibrit teknolojisiyle ekonomik, geniş ve güvenli aile aracı."
+    },
+    {
+        "id": 7,
+        "brand": "Honda",
+        "model": "CR-V Hybrid",
+        "price": 1550000,
+        "type": "SUV",
+        "fuel": "Hybrid",
+        "usage": "Family",
+        "image": "/images/honda-crv.jpg",
+        "description": "Konforlu iç mekan, hibrit motor ve yüksek güvenlik standartları."
+    },
+    {
+        "id": 8,
+        "brand": "Volkswagen",
+        "model": "Golf",
+        "price": 950000,
+        "type": "Hatchback",
+        "fuel": "Gas",
+        "usage": "City",
+        "image": "/images/vw-golf.jpg",
+        "description": "Kaliteli iç mekan ve sürüş keyfi sunan kompakt araç."
+    },
+    {
+        "id": 9,
+        "brand": "Hyundai",
+        "model": "Tucson",
+        "price": 1350000,
+        "type": "SUV",
+        "fuel": "Hybrid",
+        "usage": "Family",
+        "image": "/images/hyundai-tucson.jpg",
+        "description": "Modern tasarım, hibrit teknoloji ve geniş iç hacim."
+    },
+    {
+        "id": 10,
+        "brand": "Mazda",
+        "model": "CX-5",
+        "price": 1400000,
+        "type": "SUV",
+        "fuel": "Gas",
+        "usage": "Family",
+        "image": "/images/mazda-cx5.jpg",
+        "description": "Sportif sürüş dinamikleri ve premium iç mekan."
+    },
+    {
+        "id": 11,
+        "brand": "Nissan",
+        "model": "Qashqai",
+        "price": 1250000,
+        "type": "SUV",
+        "fuel": "Hybrid",
+        "usage": "City",
+        "image": "/images/nissan-qashqai.jpg",
+        "description": "Şehir içi kullanım için ideal boyutlarda hibrit SUV."
+    },
+    {
+        "id": 12,
+        "brand": "BMW",
+        "model": "X3",
+        "price": 2200000,
+        "type": "SUV",
+        "fuel": "Diesel",
+        "usage": "Long distance",
+        "image": "/images/bmw-x3.jpg",
+        "description": "Premium konfor, güçlü motor ve uzun yol konforu."
+    },
+    {
+        "id": 13,
+        "brand": "Mercedes",
+        "model": "A-Class",
+        "price": 1100000,
+        "type": "Sedan",
+        "fuel": "Gas",
+        "usage": "City",
+        "image": "/images/mercedes-a.jpg",
+        "description": "Lüks ve teknoloji dolu kompakt sedan."
+    },
+    {
+        "id": 14,
+        "brand": "Kia",
+        "model": "Sportage",
+        "price": 1300000,
+        "type": "SUV",
+        "fuel": "Hybrid",
+        "usage": "Family",
+        "image": "/images/kia-sportage.jpg",
+        "description": "Uzun garanti, hibrit motor ve geniş ekipman."
+    },
+    {
+        "id": 15,
+        "brand": "Ford",
+        "model": "Focus",
+        "price": 900000,
+        "type": "Hatchback",
+        "fuel": "Gas",
+        "usage": "City",
+        "image": "/images/ford-focus.jpg",
+        "description": "Güvenilir, ekonomik ve pratik şehir aracı."
+    }
+]
